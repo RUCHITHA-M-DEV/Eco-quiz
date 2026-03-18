@@ -1,0 +1,82 @@
+/* Dashboard container */
+.dashboard-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 100, 0, 0.25);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Heading */
+.dashboard-container h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1b5e20;
+  margin-bottom: 20px;
+}
+
+/* No data text */
+.dashboard-container p {
+  font-size: 16px;
+  color: #444;
+  margin-top: 20px;
+}
+
+/* Table styling */
+.dashboard-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 16px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 100, 0, 0.2);
+}
+
+/* Table header */
+.dashboard-container th {
+  background-color: #2e7d32;
+  color: white;
+  padding: 14px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Table body */
+.dashboard-container td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  color: #222;
+}
+
+/* Row hover */
+.dashboard-container tbody tr:hover {
+  background-color: #e8f5e9;
+  transition: background-color 0.3s ease;
+}
+
+/* Responsive table */
+@media screen and (max-width: 768px) {
+  .dashboard-container table {
+    font-size: 14px;
+  }
+  .dashboard-container th, .dashboard-container td {
+    padding: 10px;
+  }
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

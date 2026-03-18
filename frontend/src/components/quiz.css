@@ -1,0 +1,123 @@
+/* Apply full-page background image */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 100%;
+  color: #003300;
+}
+
+/* Quiz container: no image needed here anymore */
+.quiz-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  /* Removed background-related styles from here */
+}
+
+/* Main content section */
+.question-section,
+.result-section {
+  
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 100, 0, 0.3);
+  text-align: center;
+  width: 90%;
+  max-width: 600px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.question-section:hover,
+.result-section:hover {
+  transform: scale(1.01);
+}
+
+.question-section h2,
+.result-section h1 {
+  color: #051308;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.question-section h3 {
+  font-size: 18px;
+  color: #051106;
+  margin-bottom: 20px;
+}
+
+/* Option buttons */
+.options-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.options-section button {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.options-section button:hover {
+  background-color: #43a047;
+  transform: scale(1.02);
+  box-shadow: 0 4px 10px rgba(46, 125, 50, 0.3);
+}
+
+/* Result section button */
+.result-section button {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.result-section button:hover {
+  background-color: #388e3c;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+  .question-section,
+  .result-section {
+    padding: 20px;
+  }
+
+  .options-section button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.8s ease-out both;
+}
+

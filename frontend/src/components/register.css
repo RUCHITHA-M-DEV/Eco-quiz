@@ -1,0 +1,104 @@
+/* ===== REGISTER PAGE OVERRIDES (no green) ===== */
+
+/* Background wrapper */
+.register-wrapper{
+  background-image:url('images/image6.jpg');
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* Container + heading */
+.register-container{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:30px;
+  animation:fadeIn 1s ease-in-out;
+}
+
+.register-container h1{
+  font-size:36px;
+  color:#0f1e35 !important;              /* deep navy */
+  margin-bottom:24px;
+  text-shadow:1px 1px 6px rgba(255,255,255,.7);
+}
+
+/* Form card */
+.register-form{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  width:100%;
+  max-width:420px;
+  background:rgba(255,255,255,.92) !important;
+  padding:40px;
+  border-radius:16px;
+  box-shadow:0 8px 28px rgba(0,0,0,.35);
+  backdrop-filter:blur(6px);
+  color:#2b2b2b !important;
+}
+
+/* Inputs */
+.register-form .input-field{
+  padding:14px;
+  border:1px solid #999 !important;
+  border-radius:10px;
+  font-size:16px;
+  outline:none;
+  color:#2b2b2b !important;
+  background:#fdfdfd !important;
+  transition:border-color .3s ease, box-shadow .3s ease;
+}
+.register-form .input-field:focus{
+  border-color:#1e3a8a !important;       /* navy focus */
+  box-shadow:0 0 6px rgba(30,58,138,.35) !important;
+}
+
+/* Submit button (navy, not green) */
+.register-form .submit-button{
+  background:#1e3a8a !important;          /* navy */
+  color:#fff !important;
+  border:none !important;
+  padding:14px;
+  font-size:16px;
+  border-radius:10px;
+  cursor:pointer;
+  transition:background-color .3s ease, transform .2s ease;
+}
+.register-form .submit-button:hover{
+  background:#152c63 !important;          /* darker navy */
+  transform:scale(1.03);
+}
+
+/* Bottom text + link */
+.register-container p{
+  margin-top:16px;
+  font-weight:500;
+  color:#0f1e35 !important;               /* navy */
+}
+.register-container a{
+  color:#0f1e35 !important;
+  text-decoration:none;
+  font-weight:700;
+}
+.register-container a:hover{
+  text-decoration:underline;
+}
+
+/* Animation */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* Mobile */
+@media (max-width:600px){
+  .register-form{padding:20px;}
+  .register-container h1{font-size:28px;}
+}

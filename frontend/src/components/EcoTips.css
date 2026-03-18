@@ -1,0 +1,102 @@
+/* Full-screen background with greenery theme */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   /* Replace with your actual path */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #2e4d2c;
+}
+
+/* Main page wrapper */
+.eco-tips-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 0;
+  padding: 40px 20px;
+  background-color: rgba(255, 255, 255, 0.85); /* Semi-transparent white overlay */
+
+}
+
+/* Container for tips */
+.eco-tips-container {
+  background-color: #f2fdf4;
+  padding: 30px;
+  width: 100%;
+  max-width: 1450px;
+  background-image: url('images/image5.jpg');
+  background-size: cover;
+
+}
+
+/* Header */
+.eco-tips-container h1 {
+  text-align: center;
+  color: #145214;
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+}
+
+/* Tip of the day box */
+.tip-of-the-day {
+  background-color: transparent;
+  padding: 15px 20px;
+  border-left: 6px solid #4caf50;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+}
+
+/* Accordion section titles */
+.accordion-title {
+  cursor: pointer;
+  font-size: 1.4rem;
+  background-color: transparent;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin: 10px 0;
+  transition: background-color 0.3s ease;
+}
+
+.accordion-title:hover {
+  background-color: #d4f4d2;
+}
+
+/* Tips list */
+.eco-section ul {
+  list-style-type: disc;
+  padding-left: 25px;
+  margin: 10px 0 20px;
+}
+
+.eco-section li {
+  padding: 5px 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* Navigation buttons */
+.eco-nav-links {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.eco-btn {
+  display: inline-block;
+  margin: 10px 15px;
+  padding: 12px 25px;
+  background-color: #4caf50;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+  transition: background-color 0.3s ease;
+}
+
+.eco-btn:hover {
+  background-color: #388e3c;
+}
